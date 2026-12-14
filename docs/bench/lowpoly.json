@@ -1,0 +1,459 @@
+{
+ "meta": {
+  "blender": "5.1.2",
+  "machine": "AMD Ryzen 9 5900X (12 cores), 32 GB RAM, Windows 11",
+  "conditions": "procedural demo inputs (gamify demo rock / creature, seed 0); deviation sampled on up to 60,000 vertices; times are wall-clock inside Blender, CPU only",
+  "timing_note": "part of the runs overlapped with another Blender job on the same machine; treat the seconds as rough",
+  "triangle_quality": "edge-length coefficient of variation and share of triangles with a smallest angle under 20 degrees (checks.triangle_quality)"
+ },
+ "rows": [
+  {
+   "shape": "creature",
+   "requested": "quadriflow",
+   "method": "quadriflow",
+   "target_tris": 2000,
+   "low_tris": 1846,
+   "high_faces": 390028,
+   "height_m": 1.30763,
+   "high_to_low": {
+    "mean_mm": 3.937,
+    "p95_mm": 8.196,
+    "max_mm": 177.641,
+    "p95_pct_height": 0.6268
+   },
+   "low_to_high": {
+    "mean_mm": 0.413,
+    "p95_mm": 2.242,
+    "max_mm": 15.727,
+    "p95_pct_height": 0.1715
+   },
+   "seconds_remesh": 5.57,
+   "seconds_total": 15.43,
+   "triangle_quality": {
+    "edge_length_cv": 0.2101,
+    "sliver_share": 0.0016,
+    "min_angle_p5_deg": 33.05
+   }
+  },
+  {
+   "shape": "creature",
+   "requested": "quadriflow",
+   "method": "quadriflow",
+   "target_tris": 4000,
+   "low_tris": 3608,
+   "high_faces": 390028,
+   "height_m": 1.30763,
+   "high_to_low": {
+    "mean_mm": 2.923,
+    "p95_mm": 4.674,
+    "max_mm": 165.743,
+    "p95_pct_height": 0.3574
+   },
+   "low_to_high": {
+    "mean_mm": 0.228,
+    "p95_mm": 0.746,
+    "max_mm": 27.355,
+    "p95_pct_height": 0.0571
+   },
+   "seconds_remesh": 6.36,
+   "seconds_total": 16.71,
+   "triangle_quality": {
+    "edge_length_cv": 0.2114,
+    "sliver_share": 0.0008,
+    "min_angle_p5_deg": 35.34
+   }
+  },
+  {
+   "shape": "creature",
+   "requested": "quadriflow",
+   "method": "quadriflow",
+   "target_tris": 8000,
+   "low_tris": 7326,
+   "high_faces": 390028,
+   "height_m": 1.30763,
+   "high_to_low": {
+    "mean_mm": 1.99,
+    "p95_mm": 2.678,
+    "max_mm": 147.233,
+    "p95_pct_height": 0.2048
+   },
+   "low_to_high": {
+    "mean_mm": 0.156,
+    "p95_mm": 0.295,
+    "max_mm": 23.227,
+    "p95_pct_height": 0.0226
+   },
+   "seconds_remesh": 12.91,
+   "seconds_total": 23.05,
+   "triangle_quality": {
+    "edge_length_cv": 0.2239,
+    "sliver_share": 0.0008,
+    "min_angle_p5_deg": 33.01
+   }
+  },
+  {
+   "shape": "creature",
+   "requested": "quadriflow",
+   "method": "quadriflow+decimate",
+   "target_tris": 16000,
+   "low_tris": 16000,
+   "high_faces": 390028,
+   "height_m": 1.30763,
+   "high_to_low": {
+    "mean_mm": 0.466,
+    "p95_mm": 1.221,
+    "max_mm": 36.157,
+    "p95_pct_height": 0.0934
+   },
+   "low_to_high": {
+    "mean_mm": 0.127,
+    "p95_mm": 0.322,
+    "max_mm": 14.853,
+    "p95_pct_height": 0.0246
+   },
+   "seconds_remesh": 15.44,
+   "seconds_total": 26.26,
+   "triangle_quality": {
+    "edge_length_cv": 0.287,
+    "sliver_share": 0.0192,
+    "min_angle_p5_deg": 24.51
+   }
+  },
+  {
+   "shape": "creature",
+   "requested": "decimate",
+   "method": "decimate",
+   "target_tris": 2000,
+   "low_tris": 2000,
+   "high_faces": 390028,
+   "height_m": 1.30763,
+   "high_to_low": {
+    "mean_mm": 0.718,
+    "p95_mm": 1.925,
+    "max_mm": 7.255,
+    "p95_pct_height": 0.1473
+   },
+   "low_to_high": {
+    "mean_mm": 0.906,
+    "p95_mm": 2.049,
+    "max_mm": 3.286,
+    "p95_pct_height": 0.1567
+   },
+   "seconds_remesh": 9.58,
+   "seconds_total": 25.51,
+   "triangle_quality": {
+    "edge_length_cv": 0.3124,
+    "sliver_share": 0.0765,
+    "min_angle_p5_deg": 17.33
+   }
+  },
+  {
+   "shape": "creature",
+   "requested": "decimate",
+   "method": "decimate",
+   "target_tris": 4000,
+   "low_tris": 4000,
+   "high_faces": 390028,
+   "height_m": 1.30763,
+   "high_to_low": {
+    "mean_mm": 0.429,
+    "p95_mm": 1.111,
+    "max_mm": 8.981,
+    "p95_pct_height": 0.085
+   },
+   "low_to_high": {
+    "mean_mm": 0.458,
+    "p95_mm": 1.086,
+    "max_mm": 2.633,
+    "p95_pct_height": 0.083
+   },
+   "seconds_remesh": 5.39,
+   "seconds_total": 22.6,
+   "triangle_quality": {
+    "edge_length_cv": 0.3219,
+    "sliver_share": 0.0808,
+    "min_angle_p5_deg": 17.06
+   }
+  },
+  {
+   "shape": "creature",
+   "requested": "decimate",
+   "method": "decimate",
+   "target_tris": 8000,
+   "low_tris": 8000,
+   "high_faces": 390028,
+   "height_m": 1.30763,
+   "high_to_low": {
+    "mean_mm": 0.276,
+    "p95_mm": 0.692,
+    "max_mm": 9.684,
+    "p95_pct_height": 0.0529
+   },
+   "low_to_high": {
+    "mean_mm": 0.228,
+    "p95_mm": 0.585,
+    "max_mm": 2.708,
+    "p95_pct_height": 0.0448
+   },
+   "seconds_remesh": 4.9,
+   "seconds_total": 15.7,
+   "triangle_quality": {
+    "edge_length_cv": 0.3336,
+    "sliver_share": 0.0935,
+    "min_angle_p5_deg": 16.48
+   }
+  },
+  {
+   "shape": "creature",
+   "requested": "decimate",
+   "method": "decimate",
+   "target_tris": 16000,
+   "low_tris": 16000,
+   "high_faces": 390028,
+   "height_m": 1.30763,
+   "high_to_low": {
+    "mean_mm": 0.195,
+    "p95_mm": 0.469,
+    "max_mm": 9.852,
+    "p95_pct_height": 0.0359
+   },
+   "low_to_high": {
+    "mean_mm": 0.138,
+    "p95_mm": 0.407,
+    "max_mm": 4.21,
+    "p95_pct_height": 0.0312
+   },
+   "seconds_remesh": 9.29,
+   "seconds_total": 27.03,
+   "triangle_quality": {
+    "edge_length_cv": 0.3513,
+    "sliver_share": 0.0931,
+    "min_angle_p5_deg": 16.62
+   }
+  },
+  {
+   "shape": "rock",
+   "requested": "quadriflow",
+   "method": "quadriflow",
+   "target_tris": 2000,
+   "low_tris": 1934,
+   "high_faces": 327680,
+   "height_m": 0.81724,
+   "high_to_low": {
+    "mean_mm": 3.805,
+    "p95_mm": 10.146,
+    "max_mm": 25.83,
+    "p95_pct_height": 1.2415
+   },
+   "low_to_high": {
+    "mean_mm": 0.186,
+    "p95_mm": 0.328,
+    "max_mm": 12.967,
+    "p95_pct_height": 0.0401
+   },
+   "seconds_remesh": 61.63,
+   "seconds_total": 69.55,
+   "triangle_quality": {
+    "edge_length_cv": 0.2006,
+    "sliver_share": 0.0,
+    "min_angle_p5_deg": 36.08
+   }
+  },
+  {
+   "shape": "rock",
+   "requested": "quadriflow",
+   "method": "quadriflow",
+   "target_tris": 4000,
+   "low_tris": 4048,
+   "high_faces": 327680,
+   "height_m": 0.81724,
+   "high_to_low": {
+    "mean_mm": 2.327,
+    "p95_mm": 6.345,
+    "max_mm": 17.313,
+    "p95_pct_height": 0.7763
+   },
+   "low_to_high": {
+    "mean_mm": 0.096,
+    "p95_mm": 0.169,
+    "max_mm": 10.457,
+    "p95_pct_height": 0.0207
+   },
+   "seconds_remesh": 64.95,
+   "seconds_total": 73.59,
+   "triangle_quality": {
+    "edge_length_cv": 0.2033,
+    "sliver_share": 0.0017,
+    "min_angle_p5_deg": 36.55
+   }
+  },
+  {
+   "shape": "rock",
+   "requested": "quadriflow",
+   "method": "quadriflow",
+   "target_tris": 8000,
+   "low_tris": 8126,
+   "high_faces": 327680,
+   "height_m": 0.81724,
+   "high_to_low": {
+    "mean_mm": 1.395,
+    "p95_mm": 3.846,
+    "max_mm": 11.144,
+    "p95_pct_height": 0.4706
+   },
+   "low_to_high": {
+    "mean_mm": 0.071,
+    "p95_mm": 0.155,
+    "max_mm": 9.455,
+    "p95_pct_height": 0.019
+   },
+   "seconds_remesh": 72.61,
+   "seconds_total": 82.59,
+   "triangle_quality": {
+    "edge_length_cv": 0.1914,
+    "sliver_share": 0.001,
+    "min_angle_p5_deg": 38.36
+   }
+  },
+  {
+   "shape": "rock",
+   "requested": "quadriflow",
+   "method": "quadriflow",
+   "target_tris": 16000,
+   "low_tris": 16216,
+   "high_faces": 327680,
+   "height_m": 0.81724,
+   "high_to_low": {
+    "mean_mm": 0.891,
+    "p95_mm": 2.461,
+    "max_mm": 10.799,
+    "p95_pct_height": 0.3012
+   },
+   "low_to_high": {
+    "mean_mm": 0.09,
+    "p95_mm": 0.168,
+    "max_mm": 13.812,
+    "p95_pct_height": 0.0206
+   },
+   "seconds_remesh": 75.15,
+   "seconds_total": 86.52,
+   "triangle_quality": {
+    "edge_length_cv": 0.1991,
+    "sliver_share": 0.0023,
+    "min_angle_p5_deg": 36.58
+   }
+  },
+  {
+   "shape": "rock",
+   "requested": "decimate",
+   "method": "decimate",
+   "target_tris": 2000,
+   "low_tris": 2000,
+   "high_faces": 327680,
+   "height_m": 0.81724,
+   "high_to_low": {
+    "mean_mm": 1.562,
+    "p95_mm": 4.091,
+    "max_mm": 12.445,
+    "p95_pct_height": 0.5006
+   },
+   "low_to_high": {
+    "mean_mm": 1.62,
+    "p95_mm": 3.924,
+    "max_mm": 6.64,
+    "p95_pct_height": 0.4801
+   },
+   "seconds_remesh": 22.31,
+   "seconds_total": 29.15,
+   "triangle_quality": {
+    "edge_length_cv": 0.2816,
+    "sliver_share": 0.043,
+    "min_angle_p5_deg": 21.11
+   }
+  },
+  {
+   "shape": "rock",
+   "requested": "decimate",
+   "method": "decimate",
+   "target_tris": 4000,
+   "low_tris": 4000,
+   "high_faces": 327680,
+   "height_m": 0.81724,
+   "high_to_low": {
+    "mean_mm": 0.936,
+    "p95_mm": 2.44,
+    "max_mm": 6.836,
+    "p95_pct_height": 0.2986
+   },
+   "low_to_high": {
+    "mean_mm": 0.978,
+    "p95_mm": 2.415,
+    "max_mm": 4.206,
+    "p95_pct_height": 0.2955
+   },
+   "seconds_remesh": 22.25,
+   "seconds_total": 29.01,
+   "triangle_quality": {
+    "edge_length_cv": 0.2815,
+    "sliver_share": 0.0452,
+    "min_angle_p5_deg": 20.8
+   }
+  },
+  {
+   "shape": "rock",
+   "requested": "decimate",
+   "method": "decimate",
+   "target_tris": 8000,
+   "low_tris": 8000,
+   "high_faces": 327680,
+   "height_m": 0.81724,
+   "high_to_low": {
+    "mean_mm": 0.569,
+    "p95_mm": 1.467,
+    "max_mm": 4.347,
+    "p95_pct_height": 0.1795
+   },
+   "low_to_high": {
+    "mean_mm": 0.564,
+    "p95_mm": 1.413,
+    "max_mm": 2.727,
+    "p95_pct_height": 0.1729
+   },
+   "seconds_remesh": 22.04,
+   "seconds_total": 28.97,
+   "triangle_quality": {
+    "edge_length_cv": 0.2861,
+    "sliver_share": 0.0536,
+    "min_angle_p5_deg": 19.61
+   }
+  },
+  {
+   "shape": "rock",
+   "requested": "decimate",
+   "method": "decimate",
+   "target_tris": 16000,
+   "low_tris": 16000,
+   "high_faces": 327680,
+   "height_m": 0.81724,
+   "high_to_low": {
+    "mean_mm": 0.345,
+    "p95_mm": 0.88,
+    "max_mm": 2.263,
+    "p95_pct_height": 0.1077
+   },
+   "low_to_high": {
+    "mean_mm": 0.313,
+    "p95_mm": 0.793,
+    "max_mm": 1.501,
+    "p95_pct_height": 0.097
+   },
+   "seconds_remesh": 23.03,
+   "seconds_total": 30.13,
+   "triangle_quality": {
+    "edge_length_cv": 0.294,
+    "sliver_share": 0.0616,
+    "min_angle_p5_deg": 18.9
+   }
+  }
+ ]
+}

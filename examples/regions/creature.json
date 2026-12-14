@@ -1,0 +1,34 @@
+{
+  "_comment": "Regions of the demo creature (gamify demo creature). Working frame after gamify lowpoly: metres, Z up, facing -Y, feet on z = 0, centred on the feet. The layout is CREATURE in genmesh_gamify/blender/demo.py moved by the lowpoly offset [0.0, 0.069, 0.007] (creature_lowpoly.json, transform).",
+  "soft": 0.006,
+  "regions": [
+    {
+      "name": "horn",
+      "where": {
+        "capsule": {"a": [0.085, 0.069, 1.107], "b": [0.17, 0.109, 1.307], "radius": 0.055, "mirror": "x"},
+        "not": {"sphere": {"center": [0.0, 0.049, 0.997], "radius": 0.168}}
+      }
+    },
+    {
+      "name": "belly",
+      "where": {
+        "sphere": {"center": [0.0, -0.051, 0.557], "radius": 0.15},
+        "facing": {"direction": "front", "min": 0.25}
+      }
+    },
+    {
+      "name": "belt",
+      "where": {
+        "height": {"min": 0.41, "max": 0.47},
+        "range": {"axis": "x", "abs": true, "max": 0.25}
+      }
+    },
+    {
+      "name": "stripe",
+      "where": {
+        "profile": {"along": "z", "across": "x", "points": [[0.49, 0.02], [0.71, 0.045], [0.91, 0.03]]},
+        "facing": {"direction": "back", "min": 0.3}
+      }
+    }
+  ]
+}

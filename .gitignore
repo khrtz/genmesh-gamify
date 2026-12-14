@@ -1,0 +1,23 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+dist/
+build/
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+coverage.json
+htmlcov/
+.env
+# pipeline output and downloaded inputs
+out/
+work/
+downloads/
+*.blend
+*.blend1
+*.npy
+*.glb
+!docs/images/*.png

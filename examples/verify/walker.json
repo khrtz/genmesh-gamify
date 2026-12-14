@@ -1,0 +1,14 @@
+{
+  "_comment": "Gates for the demo walker (gamify demo walker / walker-faulty). The game moves it at 0.6 m/s at model scale.",
+  "triangle_budget": 2000,
+  "animation": {
+    "fps": 30,
+    "clips": {"idle": 2.0, "walk": 1.0},
+    "loops": ["idle", "walk"],
+    "idle": "idle",
+    "feet": {"l": ["foot_l"], "r": ["foot_r"]},
+    "forward": [0, -1, 0],
+    "locomotion": [{"clip": "walk", "speed": 0.6, "scale": 1.0}],
+    "required_bones": ["hips", "foot_l", "foot_r"]
+  }
+}

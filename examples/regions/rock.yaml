@@ -1,0 +1,14 @@
+# Regions of the demo rock (gamify demo rock). Heights relative to the covered bounding box.
+soft_dot: 0.15
+regions:
+  - name: moss            # upward-facing surface on the upper part
+    where:
+      all:
+        - facing: {direction: up, min: 0.55}
+        - height: {min: 0.35, relative: true, soft: 0.02}
+  - name: dirt            # a band near the ground, all the way round
+    where:
+      height: {max: 0.15, relative: true, soft: 0.03}
+  - name: crevice         # concave creases, from the baked curvature (0.5 = flat)
+    where:
+      curvature: {max: 0.38, soft: 0.06}

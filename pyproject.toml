@@ -1,0 +1,38 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "genmesh-gamify"
+version = "0.1.0"
+description = "Turn generated high-poly meshes (image-to-3D output) into game assets with Blender: low-poly remesh, baked maps, region masks from baked positions, and a verify report."
+readme = "README.en.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.22"]
+keywords = ["blender", "retopology", "baking", "game-assets", "image-to-3d"]
+classifiers = [
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Multimedia :: Graphics :: 3D Modeling",
+  "Typing :: Typed",
+]
+
+[project.optional-dependencies]
+yaml = ["pyyaml>=6"]
+dev = ["pytest>=8", "pyyaml>=6"]
+figures = ["matplotlib>=3.8"]
+
+[project.scripts]
+gamify = "genmesh_gamify.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/genmesh_gamify"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = ["blender: runs Blender in background mode (skipped unless GENMESH_BLENDER is set or --blender is passed)"]
